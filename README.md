@@ -33,7 +33,7 @@ Students are expected to:
 
 ## Documentation
 
-Please refer to the [Wiki](multi-MTRB-Automatic-Depression-Detection/wiki) for detailed information about:
+Please refer to the [Wiki](https://github.com/melottiv/multi-MTRB-Automatic-Depression-Detection/wiki) for detailed information about:
 
 - Project requirements and experimental design.
 - DAIC-WOZ dataset preparation and preprocessing.
